@@ -1,0 +1,7 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "SeriesHub API",
+    "version": "1.0"
+  }
+}
