@@ -11,6 +11,8 @@ def listar_series():
     """
     Lista todas as séries
     ---
+    tags:
+      - Séries
     responses:
       200:
         description: Lista de séries
@@ -24,6 +26,8 @@ def top_series():
     """
     Lista séries com nota acima de 8
     ---
+    tags:
+      - Séries
     responses:
       200:
         description: Séries bem avaliadas
@@ -33,9 +37,36 @@ def top_series():
 
     return jsonify(top)
 
-
 @series_bp.route("/series", methods=["POST"])
 def adicionar_serie():
+    """
+    Adiciona uma nova série
+    ---
+    tags:
+      - Séries
+
+    parameters:
+      - in: body
+        name: body
+        required: true
+        schema:
+          type: object
+          properties:
+            nome:
+              type: string
+              example: Stranger Things
+            genero:
+              type: string
+              example: Ficção Científica
+            nota:
+              type: number
+              example: 9.2
+    responses:
+      201:
+        description: Série adicionada com sucesso
+      400:
+        description: Erro de validação
+    """
 
     dados = request.json
 

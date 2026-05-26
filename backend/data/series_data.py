@@ -7,8 +7,8 @@ series = [
     },
     {
         "id": 2,
-        "nome": "Dark",
-        "genero": "Ficção Científica",
-        "nota": 8.7
+        "nome": "The Walking Dead",
+        "genero": "Terror",
+        "nota": 10
     }
 ]
